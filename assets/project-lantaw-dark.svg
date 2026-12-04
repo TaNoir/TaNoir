@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="414" height="140" viewBox="0 0 414 140" role="img" aria-label="Lantaw — Privacy-first 24-month peso cashflow forecaster built for PH paydays, installments &amp; paluwagan. Runs 100% locally.">
+  <!-- Card Surface -->
+  <rect x="0.5" y="0.5" width="413" height="139" rx="6" fill="#0b0b0c" stroke="#27272b" stroke-width="1"/>
+  <!-- Top Accent Corner Bar -->
+  <rect x="1" y="1" width="44" height="2" fill="#5b9bff" shape-rendering="crispEdges"/>
+
+  <!-- Left Pixel-Art Icon Box -->
+  <rect x="16" y="18" width="56" height="56" rx="4" fill="#111113" stroke="#383842" stroke-width="1"/>
+  <path d="M50,25h6v3h-6zM47,28h3v3h-3zM56,28h3v3h-3zM50,31h6v3h-6z" fill="#dceaff" shape-rendering="crispEdges"/>
+    <path d="M50,28h6v3h-6zM56,37h6v3h-6zM47,40h6v3h-6zM56,40h6v3h-6zM47,43h6v3h-6zM56,43h6v3h-6zM38,46h6v3h-6zM47,46h6v3h-6zM56,46h6v3h-6zM38,49h6v3h-6zM47,49h6v3h-6zM56,49h6v3h-6zM38,52h6v3h-6zM47,52h6v3h-6zM56,52h6v3h-6z" fill="#5b9bff" shape-rendering="crispEdges"/>
+    <path d="M29,49h6v3h-6zM29,52h6v3h-6zM26,61h36v3h-36z" fill="#4e566e" shape-rendering="crispEdges"/>
+    <path d="M23,55h42v3h-42z" fill="#09090b" shape-rendering="crispEdges"/>
+    <path d="M23,58h42v3h-42z" fill="#272a36" shape-rendering="crispEdges"/>
+
+  <!-- Title + Year + Live/Repo Pill -->
+  <text x="86" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#ededee">Lantaw</text>
+  <text x="86" y="49" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#94949b">2026</text>
+
+  <rect x="348" y="18" width="50" height="20" rx="2" fill="#111113" stroke="#383842" stroke-width="1"/>
+  <text x="373" y="31.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#5b9bff">REPO ↗</text>
+
+  <!-- 2-Line Description -->
+  <text x="86" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#94949b">Privacy-first 24-month peso cashflow forecaster built for</text>
+  <text x="86" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#94949b">PH paydays, installments &amp; paluwagan. Runs 100% locally.</text>
+
+  <!-- Bottom Divider -->
+  <line x1="16" y1="103" x2="398" y2="103" stroke="#27272b" stroke-width="1"/>
+
+  <!-- Primary Language Dot + Name -->
+  <rect x="16" y="116" width="8" height="8" fill="#ff3e00" stroke="#27272b" stroke-width="0.7" shape-rendering="crispEdges"/>
+  <text x="30" y="123.5" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" fill="#ededee">Svelte</text>
+
+  <!-- Secondary Stack Pills -->
+  <g transform="translate(122, 111.5)">
+    <rect x="0" y="0" width="70" height="17" rx="2" fill="#111113" stroke="#27272b" stroke-width="1"/>
+      <text x="35" y="11.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#94949b">TypeScript</text>
+    <rect x="76" y="0" width="35.2" height="17" rx="2" fill="#111113" stroke="#27272b" stroke-width="1"/>
+      <text x="93.6" y="11.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#94949b">Rust</text>
+  </g>
+
+  
+</svg>

@@ -1,0 +1,137 @@
+{
+  "username": "TaNoir",
+  "displayName": "Evander Amorcillo",
+  "alias": "null.rot",
+  "wallSign": "EVANDER // NULL.ROT",
+  "role": "Software Developer",
+  "status": "OPEN TO WORK",
+  "education": "BS IT · 4th Year · University of Mindanao",
+  "educationShort": "BS IT · 4TH YR",
+  "bioLines": [
+    "4th-year IT student at University of Mindanao building full-stack web apps from UI to database.",
+    "Lately C# and ASP.NET, with Rust on the side. Latest project: Kadr."
+  ],
+  "location": {
+    "city": "Davao City",
+    "shortCity": "davao",
+    "region": "Davao City, PH",
+    "country": "Philippines",
+    "latitude": 7.1907,
+    "longitude": 125.4553,
+    "timezone": "Asia/Manila",
+    "tzLabel": "PHT"
+  },
+  "links": {
+    "portfolio": "https://amorcillo.vercel.app",
+    "portfolioDisplay": "amorcillo.vercel.app",
+    "linkedin": "https://www.linkedin.com/in/evander-harold-amorcillo-183a77381/",
+    "email": "evanderamorcillo@gmail.com",
+    "github": "https://github.com/TaNoir"
+  },
+  "avatar": {
+    "sourceUrl": "https://raw.githubusercontent.com/TaNoir/Personal-Resume/main/public/dog.png",
+    "localFallback": "assets/avatar-source.png",
+    "badge": "11"
+  },
+  "projects": [
+    {
+      "slug": "kadr",
+      "name": "Kadr",
+      "year": "2026",
+      "badge": "LIVE",
+      "url": "https://kadrph.vercel.app/",
+      "icon": "camera",
+      "description": [
+        "AI photo framing & offline film studio. Gemini finds the",
+        "strongest crop; exports full-res on-device with zero deps."
+      ],
+      "primaryLanguage": "JavaScript",
+      "tags": ["Gemini", "Canvas", "PWA"]
+    },
+    {
+      "slug": "mobileops",
+      "name": "MobileOps Connect",
+      "year": "2025",
+      "badge": "LIVE",
+      "url": "https://moppscon.runasp.net/",
+      "icon": "server",
+      "description": [
+        "Full-stack ERP for inventory, purchase orders, PDF payroll",
+        "& live SignalR stock sync behind role-based access."
+      ],
+      "primaryLanguage": "C#",
+      "tags": ["ASP.NET", "SQL Server", "SignalR"]
+    },
+    {
+      "slug": "lantaw",
+      "name": "Lantaw",
+      "year": "2026",
+      "badge": "REPO",
+      "repo": "TaNoir/lantaw",
+      "url": "https://github.com/TaNoir/lantaw",
+      "icon": "horizon",
+      "description": [
+        "Privacy-first 24-month peso cashflow forecaster built for",
+        "PH paydays, installments & paluwagan. Runs 100% locally."
+      ],
+      "primaryLanguage": "Svelte",
+      "tags": ["TypeScript", "Rust"]
+    },
+    {
+      "slug": "portfolio",
+      "name": "amorcillo.vercel.app",
+      "year": "2026",
+      "badge": "LIVE",
+      "repo": "TaNoir/Personal-Resume",
+      "url": "https://amorcillo.vercel.app",
+      "icon": "crt",
+      "description": [
+        "One-page cybergrunge portfolio with live Davao weather,",
+        "shared pixel wall, audio player & hidden terminal."
+      ],
+      "primaryLanguage": "TypeScript",
+      "tags": ["Next.js", "React", "Tailwind"]
+    }
+  ],
+  "shelfBonusLanguages": [
+    { "name": "C#", "bytes": 140000 },
+    { "name": "SQL", "bytes": 75000 }
+  ],
+  "stack": {
+    "totalCount": 39,
+    "groups": [
+      {
+        "label": "LANGS",
+        "items": ["TypeScript", "C#", "Rust", "JavaScript", "Python", "SQL", "Java", "C++"]
+      },
+      {
+        "label": "WEB",
+        "items": ["Next.js", "React", "Svelte", "ASP.NET Core", "Node.js", "SignalR", "Tailwind", "PWA"]
+      },
+      {
+        "label": "DATA & OPS",
+        "items": ["PostgreSQL", "SQL Server", "SQLite", "Supabase", "EF Core", "Git", "Vercel"]
+      }
+    ]
+  },
+  "certificates": [
+    {
+      "name": "Network Security",
+      "issuer": "Certiport IT Specialist",
+      "date": "2026",
+      "url": "https://amorcillo.vercel.app/certs/network-security.pdf"
+    },
+    {
+      "name": "Networking",
+      "issuer": "Certiport IT Specialist",
+      "date": "2025",
+      "url": "https://amorcillo.vercel.app/certs/networking.pdf"
+    },
+    {
+      "name": "Databases",
+      "issuer": "Certiport IT Specialist",
+      "date": "2025",
+      "url": "https://amorcillo.vercel.app/certs/databases.pdf"
+    }
+  ]
+}

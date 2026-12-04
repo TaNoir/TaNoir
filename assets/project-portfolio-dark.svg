@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="414" height="140" viewBox="0 0 414 140" role="img" aria-label="amorcillo.vercel.app — One-page cybergrunge portfolio with live Davao weather, shared pixel wall, audio player &amp; hidden terminal.">
+  <!-- Card Surface -->
+  <rect x="0.5" y="0.5" width="413" height="139" rx="6" fill="#0b0b0c" stroke="#27272b" stroke-width="1"/>
+  <!-- Top Accent Corner Bar -->
+  <rect x="1" y="1" width="44" height="2" fill="#5b9bff" shape-rendering="crispEdges"/>
+
+  <!-- Left Pixel-Art Icon Box -->
+  <rect x="16" y="18" width="56" height="56" rx="4" fill="#111113" stroke="#383842" stroke-width="1"/>
+  <path d="M23,25h42v3h-42zM20,28h3v3h-3zM65,28h3v3h-3zM20,31h3v3h-3zM41,31h3v3h-3zM65,31h3v3h-3zM20,34h3v3h-3zM38,34h9v3h-9zM65,34h3v3h-3zM20,37h3v3h-3zM35,37h15v3h-15zM65,37h3v3h-3zM20,40h3v3h-3zM32,40h21v3h-21zM65,40h3v3h-3zM20,43h3v3h-3zM29,43h27v3h-27zM65,43h3v3h-3zM20,46h3v3h-3zM32,46h21v3h-21zM65,46h3v3h-3zM20,49h3v3h-3zM35,49h15v3h-15zM65,49h3v3h-3zM20,52h3v3h-3zM38,52h9v3h-9zM65,52h3v3h-3zM20,55h3v3h-3zM65,55h3v3h-3zM23,58h42v3h-42zM38,61h12v3h-12zM32,64h6v3h-6zM50,64h6v3h-6z" fill="#09090b" shape-rendering="crispEdges"/>
+    <path d="M23,28h42v3h-42zM23,31h3v3h-3zM59,31h6v3h-6zM23,34h3v3h-3zM59,34h6v3h-6zM23,37h3v3h-3zM59,37h6v3h-6zM23,40h3v3h-3zM59,40h6v3h-6zM23,43h3v3h-3zM59,43h6v3h-6zM23,46h3v3h-3zM59,46h6v3h-6zM23,49h3v3h-3zM59,49h6v3h-6zM23,52h3v3h-3zM59,52h6v3h-6zM23,55h42v3h-42zM38,64h12v3h-12z" fill="#272a36" shape-rendering="crispEdges"/>
+    <path d="M26,31h15v3h-15zM44,31h15v3h-15zM26,34h12v3h-12zM47,34h12v3h-12zM26,37h9v3h-9zM50,37h9v3h-9zM26,40h6v3h-6zM53,40h6v3h-6zM26,43h3v3h-3zM56,43h3v3h-3zM26,46h6v3h-6zM53,46h6v3h-6zM26,49h9v3h-9zM50,49h9v3h-9zM26,52h12v3h-12zM47,52h12v3h-12z" fill="#5b9bff" shape-rendering="crispEdges"/>
+
+  <!-- Title + Year + Live/Repo Pill -->
+  <text x="86" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#ededee">amorcillo.vercel.app</text>
+  <text x="86" y="49" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#94949b">2026</text>
+
+  <rect x="348" y="18" width="50" height="20" rx="2" fill="#111113" stroke="#383842" stroke-width="1"/>
+  <text x="373" y="31.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9" font-weight="600" fill="#5b9bff">LIVE ↗</text>
+
+  <!-- 2-Line Description -->
+  <text x="86" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#94949b">One-page cybergrunge portfolio with live Davao weather,</text>
+  <text x="86" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" fill="#94949b">shared pixel wall, audio player &amp; hidden terminal.</text>
+
+  <!-- Bottom Divider -->
+  <line x1="16" y1="103" x2="398" y2="103" stroke="#27272b" stroke-width="1"/>
+
+  <!-- Primary Language Dot + Name -->
+  <rect x="16" y="116" width="8" height="8" fill="#3178c6" stroke="#27272b" stroke-width="0.7" shape-rendering="crispEdges"/>
+  <text x="30" y="123.5" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" fill="#ededee">TypeScript</text>
+
+  <!-- Secondary Stack Pills -->
+  <g transform="translate(122, 111.5)">
+    <rect x="0" y="0" width="52.6" height="17" rx="2" fill="#111113" stroke="#27272b" stroke-width="1"/>
+      <text x="26.3" y="11.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#94949b">Next.js</text>
+    <rect x="58.6" y="0" width="41" height="17" rx="2" fill="#111113" stroke="#27272b" stroke-width="1"/>
+      <text x="79.1" y="11.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#94949b">React</text>
+    <rect x="105.6" y="0" width="58.4" height="17" rx="2" fill="#111113" stroke="#27272b" stroke-width="1"/>
+      <text x="134.79999999999998" y="11.5" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#94949b">Tailwind</text>
+  </g>
+
+  
+</svg>

@@ -1,0 +1,15 @@
+{
+  "name": "tanoir-profile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Auto-updating Pixel Studio GitHub Profile README generator for Evander Amorcillo (@TaNoir), styled after amorcillo.vercel.app.",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "generate": "node scripts/generate.js",
+    "test": "node --test tests/*.test.js",
+    "preview": "node scripts/build-preview.js"
+  }
+}
