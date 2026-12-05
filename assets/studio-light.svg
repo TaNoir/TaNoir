@@ -169,11 +169,18 @@
       <path d="M171,112h15v3h-15zM165,115h27v3h-27zM162,118h33v3h-33zM171,121h9v3h-9z" fill="#1f325c" shape-rendering="crispEdges"/>
     <path d="M162,121h9v3h-9zM180,121h15v3h-15z" fill="#0e172c" shape-rendering="crispEdges"/>
     </g>
+    <g class="cloud-drift-b" opacity="0.88">
+        <path d="M128,92h18v3h-18zM122,95h30v3h-30zM119,98h39v3h-39zM116,101h45v3h-45zM125,104h12v3h-12zM146,104h9v3h-9z" fill="#1f325c" shape-rendering="crispEdges"/>
+    <path d="M116,104h9v3h-9zM137,104h9v3h-9zM155,104h9v3h-9zM119,107h42v3h-42z" fill="#0e172c" shape-rendering="crispEdges"/>
+        <path d="M73,120h15v3h-15zM67,123h27v3h-27zM64,126h33v3h-33zM73,129h9v3h-9z" fill="#1f325c" shape-rendering="crispEdges"/>
+    <path d="M64,129h9v3h-9zM82,129h15v3h-15z" fill="#0e172c" shape-rendering="crispEdges"/>
+      </g>
     <path d="M44,186 L72,168 L98,176 L132,158 L164,174 L196,166 L248,182 V202 H44 Z" fill="#0b1120" shape-rendering="crispEdges"/>
     <path d="M44,202 V182 H58 V174 H72 V186 H84 V170 H102 V184 H116 V178 H134 V188 H152 V172 H170 V184 H188 V168 H206 V182 H224 V176 H248 V202 Z" fill="#070a12" shape-rendering="crispEdges"/>
     <path d="M62,178h2v2h-2zM66,178h2v2h-2zM88,174h2v2h-2zM94,174h2v2h-2zM88,180h2v2h-2zM156,176h2v2h-2zM162,176h2v2h-2zM192,172h2v2h-2zM198,172h2v2h-2zM192,178h2v2h-2zM228,180h2v2h-2z" fill="#f5b855" opacity="0.82" shape-rendering="crispEdges"/>
-    <rect x="50" y="182" width="192" height="15" rx="2" fill="#09090b" fill-opacity="0.82"/>
-    <text x="56" y="192.5" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#dceaff">davao / 25.1°C / partly cloudy</text>
+    <path d="M56,90 L54,96 M78,118 L76,124 M98,96 L96,102 M122,128 L120,134 M146,88 L144,94 M172,114 L170,120 M196,94 L194,100 M224,122 L222,128 M68,148 L66,154 M112,156 L110,162 M160,146 L158,152 M210,152 L208,158" stroke="#7fb2ff" stroke-width="1.3" opacity="0.48" class="rain-a" shape-rendering="crispEdges"/>
+    <rect x="50" y="182" width="160.39999999999998" height="15" rx="2" fill="#09090b" fill-opacity="0.82"/>
+    <text x="56" y="192.5" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9" fill="#dceaff">davao / 23.9°C / drizzle</text>
   </g>
       <!-- Window mullion frame divider -->
       <rect x="144" y="84" width="4" height="118" fill="#262830" fill-opacity="0.72" shape-rendering="crispEdges"/>
@@ -436,7 +443,7 @@
     <rect x="0" y="288" width="840" height="28" fill="#e8e6e0" shape-rendering="crispEdges"/>
     <line x1="0" y1="288" x2="840" y2="288" stroke="#b4b1a8" stroke-width="1"/>
     <rect x="16" y="299" width="6" height="6" fill="#2450c8" class="led-pulse" shape-rendering="crispEdges"/>
-    <text x="29" y="305.5" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" letter-spacing="0.4" fill="#101014">OPEN TO WORK  ·  DAVAO CITY, PH  ·  19:29 PHT</text>
+    <text x="29" y="305.5" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" letter-spacing="0.4" fill="#101014">OPEN TO WORK  ·  DAVAO CITY, PH  ·  03:50 PHT</text>
     <text x="824" y="305.5" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="10" fill="#54545c">amorcillo.vercel.app  ·  @TaNoir</text>
   </g>
 
