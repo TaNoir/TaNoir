@@ -69,11 +69,11 @@
 
   <!-- 4-Column Live Stat Counters -->
   
-      <path d="M45,185h9v3h-9zM42,188h3v3h-3zM54,188h3v3h-3zM54,191h3v3h-3zM48,194h6v3h-6zM45,197h3v3h-3zM42,200h3v3h-3zM42,203h15v3h-15zM63,185h9v3h-9zM60,188h3v3h-3zM69,188h6v3h-6zM60,191h3v3h-3zM66,191h3v3h-3zM72,191h3v3h-3zM60,194h3v3h-3zM66,194h3v3h-3zM72,194h3v3h-3zM60,197h6v3h-6zM72,197h3v3h-3zM60,200h3v3h-3zM72,200h3v3h-3zM63,203h9v3h-9zM81,185h9v3h-9zM78,188h3v3h-3zM90,188h3v3h-3zM90,191h3v3h-3zM84,194h6v3h-6zM81,197h3v3h-3zM78,200h3v3h-3zM78,203h15v3h-15z" fill="#2450c8" shape-rendering="crispEdges"/>
+      <path d="M45,185h9v3h-9zM42,188h3v3h-3zM54,188h3v3h-3zM54,191h3v3h-3zM48,194h6v3h-6zM45,197h3v3h-3zM42,200h3v3h-3zM42,203h15v3h-15zM63,185h9v3h-9zM60,188h3v3h-3zM69,188h6v3h-6zM60,191h3v3h-3zM66,191h3v3h-3zM72,191h3v3h-3zM60,194h3v3h-3zM66,194h3v3h-3zM72,194h3v3h-3zM60,197h6v3h-6zM72,197h3v3h-3zM60,200h3v3h-3zM72,200h3v3h-3zM63,203h9v3h-9zM78,185h12v3h-12zM90,188h3v3h-3zM90,191h3v3h-3zM81,194h9v3h-9zM90,197h3v3h-3zM90,200h3v3h-3zM78,203h12v3h-12z" fill="#2450c8" shape-rendering="crispEdges"/>
       <text x="42" y="220" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#101014">CONTRIBUTIONS</text>
       <text x="42" y="233" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#54545c">LAST 12 MONTHS</text>
     <line x1="222" y1="184" x2="222" y2="234" stroke="#b4b1a8" stroke-width="1"/>
-      <path d="M240,185h12v3h-12zM252,188h3v3h-3zM252,191h3v3h-3zM243,194h9v3h-9zM252,197h3v3h-3zM252,200h3v3h-3zM240,203h12v3h-12zM261,185h9v3h-9zM258,188h3v3h-3zM270,188h3v3h-3zM270,191h3v3h-3zM264,194h6v3h-6zM261,197h3v3h-3zM258,200h3v3h-3zM258,203h15v3h-15z" fill="#101014" shape-rendering="crispEdges"/>
+      <path d="M240,185h12v3h-12zM252,188h3v3h-3zM252,191h3v3h-3zM243,194h9v3h-9zM252,197h3v3h-3zM252,200h3v3h-3zM240,203h12v3h-12zM258,185h12v3h-12zM270,188h3v3h-3zM270,191h3v3h-3zM261,194h9v3h-9zM270,197h3v3h-3zM270,200h3v3h-3zM258,203h12v3h-12z" fill="#101014" shape-rendering="crispEdges"/>
       <text x="240" y="220" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" letter-spacing="0.8" fill="#101014">ACTIVE DAYS</text>
       <text x="240" y="233" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="8.5" fill="#54545c">DAYS SHIPPED</text>
     <line x1="420" y1="184" x2="420" y2="234" stroke="#b4b1a8" stroke-width="1"/>
