@@ -40,7 +40,7 @@
   </g>
 
   <!-- Footer Note under Heatmap -->
-  <text x="48" y="175" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#94949b">Last push: <tspan fill="#ededee">20d ago · Personal-Resume</tspan></text>
+  <text x="48" y="175" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#94949b">Last push: <tspan fill="#ededee">21d ago · Personal-Resume</tspan></text>
   <text x="618" y="175" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', 'Cascadia Code', 'JetBrains Mono', Consolas, 'Liberation Mono', monospace" font-size="9.5" fill="#94949b">33 active days</text>
 
   <!-- Vertical Divider -->
