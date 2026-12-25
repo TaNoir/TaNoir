@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <sub>The window shows live weather in <b>Davao City</b> (28.3°C · overcast · 09:02 PHT). The monitor scrolls recent commits; the shelf holds a book for each language.</sub>
+  <sub>The window shows live weather in <b>Davao City</b> (26.3°C · partly cloudy · 17:50 PHT). The monitor scrolls recent commits; the shelf holds a book for each language.</sub>
 </p>
 
 <p align="center">
